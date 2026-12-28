@@ -1,0 +1,6 @@
+{
+  "name": "AlleyDock.Core",
+  "rootNamespace": "AlleyDock.Core",
+  "references": [],
+  "noEngineReferences": true
+}

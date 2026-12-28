@@ -1,0 +1,6 @@
+{
+  "name": "AlleyDock.Editor",
+  "rootNamespace": "AlleyDock.EditorTools",
+  "references": ["AlleyDock.Game"],
+  "includePlatforms": ["Editor"]
+}
