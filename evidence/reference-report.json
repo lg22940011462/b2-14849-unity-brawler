@@ -1,0 +1,95 @@
+{
+  "time": "2026-12-28T18:44:27.450Z",
+  "target": "reference",
+  "exitCode": 0,
+  "checks": [
+    {
+      "name": "structure",
+      "status": "pass",
+      "message": "14/14 项存在",
+      "failures": [],
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "seconds": 0
+    },
+    {
+      "name": "provenance",
+      "status": "pass",
+      "message": "Assets 文件 90/90 已登记",
+      "failures": [],
+      "counts": {
+        "total": 90,
+        "passed": 90,
+        "failed": 0
+      },
+      "seconds": 0
+    },
+    {
+      "name": "trace",
+      "status": "pass",
+      "message": "需求编号 32/32 可追溯",
+      "failures": [],
+      "counts": {
+        "total": 32,
+        "passed": 32,
+        "failed": 0
+      },
+      "seconds": 0
+    },
+    {
+      "name": "edit",
+      "status": "pass",
+      "message": "共 203，通过 203，失败 0，未判定 0，跳过 0。结果：build/reference/test-results/edit.xml",
+      "failures": [],
+      "counts": {
+        "total": 203,
+        "passed": 203,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0
+      },
+      "seconds": 11.8
+    },
+    {
+      "name": "play",
+      "status": "pass",
+      "message": "共 7，通过 7，失败 0，未判定 0，跳过 0。结果：build/reference/test-results/play.xml",
+      "failures": [],
+      "counts": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0
+      },
+      "seconds": 17.8
+    },
+    {
+      "name": "build",
+      "status": "pass",
+      "message": "打包成功 2/2，输出 build/reference",
+      "failures": [],
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      },
+      "seconds": 69.8
+    },
+    {
+      "name": "demo",
+      "status": "pass",
+      "message": "检查项 19/19，输出 build/reference/demo",
+      "failures": [],
+      "counts": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0
+      },
+      "seconds": 36.9
+    }
+  ]
+}

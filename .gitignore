@@ -1,0 +1,43 @@
+# Unity 生成目录（reference/ 与 starter/ 下都适用）
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emory[Cc]aptures/
+**/[Rr]ecordings/
+
+# 打包与演示输出
+**/[Bb]uild/
+**/[Bb]uilds/
+*.apk
+*.aab
+*.app
+*.unitypackage
+crashlytics-build.properties
+sysinfo.txt
+
+# IDE 与系统文件
+**/.vs/
+**/.vscode/
+**/.idea/
+**/.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Python 缓存
+__pycache__/
+*.pyc
