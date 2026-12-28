@@ -1,0 +1,5 @@
+{
+  "name": "AlleyDock.Game",
+  "rootNamespace": "AlleyDock.Game",
+  "references": ["AlleyDock.Core", "UnityEngine.UI"]
+}
