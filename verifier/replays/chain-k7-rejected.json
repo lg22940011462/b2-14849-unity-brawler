@@ -1,0 +1,70 @@
+{
+  "id": "chain-k7-rejected",
+  "requirements": [
+    "R2.2",
+    "R4.2"
+  ],
+  "description": "收招第 7 步按键无效，也不缓存",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5600,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 25,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "14": "Punch",
+    "15": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 14,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab1",
+        "stateStep": 7
+      },
+      {
+        "step": 15,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab1",
+        "stateStep": 8
+      },
+      {
+        "step": 16,
+        "id": 0,
+        "state": "Idle",
+        "move": "None"
+      },
+      {
+        "step": 20,
+        "id": 0,
+        "state": "Idle",
+        "move": "None"
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "throw-nearest",
+  "requirements": [
+    "R3.2"
+  ],
+  "description": "抓投只抓最近的一人",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5700,
+        "z": 1500,
+        "passive": true
+      },
+      {
+        "kind": "Thug",
+        "x": 5300,
+        "z": 1500,
+        "passive": true
+      },
+      {
+        "kind": "Thug",
+        "x": 5500,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 40,
+  "input": {
+    "1": "Grab",
+    "2": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 6,
+        "id": 2,
+        "state": "Down",
+        "hp": 16
+      },
+      {
+        "step": 7,
+        "id": 1,
+        "hp": 30
+      },
+      {
+        "step": 7,
+        "id": 3,
+        "hp": 30
+      }
+    ],
+    "hits": [
+      {
+        "step": 6,
+        "attacker": 0,
+        "target": 2,
+        "move": "Throw",
+        "damage": 14
+      }
+    ]
+  }
+}

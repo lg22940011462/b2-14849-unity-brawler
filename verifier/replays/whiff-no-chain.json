@@ -1,0 +1,57 @@
+{
+  "id": "whiff-no-chain",
+  "requirements": [
+    "R4.1"
+  ],
+  "description": "打空不能接招",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 15000,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 20,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "8": "Punch",
+    "9": "None",
+    "10": "Kick",
+    "11": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 8,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab1",
+        "stateStep": 1
+      },
+      {
+        "step": 10,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab1",
+        "stateStep": 3
+      },
+      {
+        "step": 16,
+        "id": 0,
+        "state": "Idle",
+        "move": "None"
+      }
+    ],
+    "hits": []
+  }
+}

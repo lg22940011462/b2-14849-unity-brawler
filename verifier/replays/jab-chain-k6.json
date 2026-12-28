@@ -1,0 +1,80 @@
+{
+  "id": "jab-chain-k6",
+  "requirements": [
+    "R4.2"
+  ],
+  "description": "三连拳，都在收招第 6 步接招",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5600,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 55,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "13": "Punch",
+    "14": "None",
+    "25": "Punch",
+    "26": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 12,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab1",
+        "stateStep": 5
+      },
+      {
+        "step": 13,
+        "id": 0,
+        "state": "Startup",
+        "move": "Jab2",
+        "stateStep": 1
+      },
+      {
+        "step": 25,
+        "id": 0,
+        "state": "Startup",
+        "move": "Jab3",
+        "stateStep": 1
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      },
+      {
+        "step": 17,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab2",
+        "damage": 6
+      },
+      {
+        "step": 30,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab3",
+        "damage": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "custom-victory",
+  "requirements": [
+    "R5.4",
+    "R7.3"
+  ],
+  "description": "单段场景清空即胜利，之后冻结",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5600,
+        "z": 1500,
+        "passive": true,
+        "hp": 6
+      }
+    ]
+  },
+  "steps": 30,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "10": "Right"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 4,
+        "phase": "Playing"
+      },
+      {
+        "step": 5,
+        "phase": "Victory",
+        "district": 1
+      },
+      {
+        "step": 5,
+        "id": 1,
+        "state": "Dead",
+        "invulnerable": true
+      },
+      {
+        "step": 30,
+        "id": 0,
+        "x": 5000
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "dodge-movement",
+  "requirements": [
+    "R5.3"
+  ],
+  "description": "带方向闪避：每步 90，第 3 至 12 步无敌",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 15000,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 30,
+  "input": {
+    "1": "Dodge, Right",
+    "2": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 2,
+        "id": 0,
+        "x": 5180,
+        "invulnerable": false
+      },
+      {
+        "step": 3,
+        "id": 0,
+        "invulnerable": true
+      },
+      {
+        "step": 12,
+        "id": 0,
+        "invulnerable": true
+      },
+      {
+        "step": 13,
+        "id": 0,
+        "invulnerable": false
+      },
+      {
+        "step": 24,
+        "id": 0,
+        "x": 7160,
+        "state": "Dodge",
+        "stateStep": 24
+      },
+      {
+        "step": 25,
+        "id": 0,
+        "x": 7160,
+        "state": "Idle"
+      }
+    ],
+    "hits": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "campaign-walk",
+  "requirements": [
+    "R2.4",
+    "R7.1"
+  ],
+  "description": "正式流程开局：向右走 10 步",
+  "scenario": {
+    "campaign": true
+  },
+  "steps": 12,
+  "input": {
+    "1": "Right",
+    "11": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 10,
+        "id": 0,
+        "x": 1600,
+        "z": 1500,
+        "facing": 1,
+        "state": "Walk",
+        "hp": 100
+      },
+      {
+        "step": 11,
+        "id": 0,
+        "x": 1600,
+        "state": "Idle"
+      },
+      {
+        "step": 12,
+        "phase": "Playing",
+        "district": 1
+      }
+    ],
+    "hits": []
+  }
+}

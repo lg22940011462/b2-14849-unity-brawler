@@ -1,0 +1,70 @@
+{
+  "id": "heavy-cancel",
+  "requirements": [
+    "R4.3"
+  ],
+  "description": "Jab1 命中后接重踢",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5600,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 45,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "8": "Kick",
+    "9": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 8,
+        "id": 0,
+        "state": "Startup",
+        "move": "Heavy",
+        "stateStep": 1
+      },
+      {
+        "step": 19,
+        "id": 0,
+        "state": "Active",
+        "move": "Heavy",
+        "stateStep": 1
+      },
+      {
+        "step": 19,
+        "id": 1,
+        "state": "Hitstun",
+        "hp": 8
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      },
+      {
+        "step": 19,
+        "attacker": 0,
+        "target": 1,
+        "move": "Heavy",
+        "damage": 16
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "facing-left",
+  "requirements": [
+    "R3.1",
+    "R2.4"
+  ],
+  "description": "朝左出拳只打左侧",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": -1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 3800,
+        "z": 1500,
+        "passive": true
+      },
+      {
+        "kind": "Thug",
+        "x": 5001,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 20,
+  "input": {
+    "1": "Punch",
+    "2": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 10,
+        "id": 2,
+        "hp": 30
+      },
+      {
+        "step": 10,
+        "id": 0,
+        "facing": -1
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      }
+    ]
+  }
+}

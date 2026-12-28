@@ -1,0 +1,80 @@
+{
+  "id": "knockdown-protection",
+  "requirements": [
+    "R5.2"
+  ],
+  "description": "倒地 40 步、起身保护 30 步",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5500,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 80,
+  "input": {
+    "1": "Grab",
+    "2": "None",
+    "72": "Punch",
+    "73": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 6,
+        "id": 1,
+        "state": "Down",
+        "stateStep": 1,
+        "invulnerable": true
+      },
+      {
+        "step": 45,
+        "id": 1,
+        "state": "Down",
+        "stateStep": 40
+      },
+      {
+        "step": 46,
+        "id": 1,
+        "state": "Idle",
+        "invulnerable": true
+      },
+      {
+        "step": 75,
+        "id": 1,
+        "invulnerable": true
+      },
+      {
+        "step": 76,
+        "id": 1,
+        "state": "Hitstun",
+        "hp": 10
+      }
+    ],
+    "hits": [
+      {
+        "step": 6,
+        "attacker": 0,
+        "target": 1,
+        "move": "Throw",
+        "damage": 14
+      },
+      {
+        "step": 76,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      }
+    ]
+  }
+}

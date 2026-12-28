@@ -1,0 +1,82 @@
+{
+  "id": "heavy-multi",
+  "requirements": [
+    "R3.2"
+  ],
+  "description": "重踢一次命中多人，各一次",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5300,
+        "z": 1800,
+        "passive": true
+      },
+      {
+        "kind": "Thug",
+        "x": 5900,
+        "z": 1200,
+        "passive": true
+      },
+      {
+        "kind": "Thug",
+        "x": 6500,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 40,
+  "input": {
+    "1": "Kick",
+    "2": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 12,
+        "id": 1,
+        "hp": 14
+      },
+      {
+        "step": 12,
+        "id": 2,
+        "hp": 14
+      },
+      {
+        "step": 12,
+        "id": 3,
+        "hp": 14
+      }
+    ],
+    "hits": [
+      {
+        "step": 12,
+        "attacker": 0,
+        "target": 1,
+        "move": "Heavy",
+        "damage": 16
+      },
+      {
+        "step": 12,
+        "attacker": 0,
+        "target": 2,
+        "move": "Heavy",
+        "damage": 16
+      },
+      {
+        "step": 12,
+        "attacker": 0,
+        "target": 3,
+        "move": "Heavy",
+        "damage": 16
+      }
+    ]
+  }
+}

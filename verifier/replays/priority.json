@@ -1,0 +1,57 @@
+{
+  "id": "priority",
+  "requirements": [
+    "R2.3"
+  ],
+  "description": "同一步多键：闪避 > 抓投 > 重踢 > 轻拳",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 15000,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 70,
+  "input": {
+    "1": "Punch, Kick, Dodge, Grab",
+    "2": "None",
+    "30": "Punch, Kick, Grab",
+    "31": "None",
+    "60": "Punch, Kick",
+    "61": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 1,
+        "id": 0,
+        "state": "Dodge",
+        "stateStep": 1
+      },
+      {
+        "step": 30,
+        "id": 0,
+        "state": "Startup",
+        "move": "Throw",
+        "stateStep": 1
+      },
+      {
+        "step": 60,
+        "id": 0,
+        "state": "Startup",
+        "move": "Heavy",
+        "stateStep": 1
+      }
+    ],
+    "hits": []
+  }
+}

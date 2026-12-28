@@ -1,0 +1,109 @@
+{
+  "id": "jab-chain-k1",
+  "requirements": [
+    "R3.2",
+    "R4.2",
+    "R4.3"
+  ],
+  "description": "三连拳，都在收招第 1 步接招",
+  "scenario": {
+    "player": {
+      "x": 5000,
+      "z": 1500,
+      "facing": 1,
+      "hp": 100
+    },
+    "enemies": [
+      {
+        "kind": "Thug",
+        "x": 5600,
+        "z": 1500,
+        "passive": true
+      }
+    ]
+  },
+  "steps": 45,
+  "input": {
+    "1": "Punch",
+    "2": "None",
+    "8": "Punch",
+    "9": "None",
+    "15": "Punch",
+    "16": "None"
+  },
+  "expect": {
+    "at": [
+      {
+        "step": 4,
+        "id": 0,
+        "state": "Startup",
+        "move": "Jab1",
+        "stateStep": 4
+      },
+      {
+        "step": 5,
+        "id": 0,
+        "state": "Active",
+        "move": "Jab1",
+        "stateStep": 1
+      },
+      {
+        "step": 8,
+        "id": 0,
+        "state": "Startup",
+        "move": "Jab2",
+        "stateStep": 1
+      },
+      {
+        "step": 15,
+        "id": 0,
+        "state": "Startup",
+        "move": "Jab3",
+        "stateStep": 1
+      },
+      {
+        "step": 36,
+        "id": 0,
+        "state": "Recovery",
+        "move": "Jab3",
+        "stateStep": 14
+      },
+      {
+        "step": 37,
+        "id": 0,
+        "state": "Idle",
+        "move": "None"
+      },
+      {
+        "step": 20,
+        "id": 1,
+        "state": "Down",
+        "stateStep": 1,
+        "hp": 8
+      }
+    ],
+    "hits": [
+      {
+        "step": 5,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab1",
+        "damage": 6
+      },
+      {
+        "step": 12,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab2",
+        "damage": 6
+      },
+      {
+        "step": 20,
+        "attacker": 0,
+        "target": 1,
+        "move": "Jab3",
+        "damage": 10
+      }
+    ]
+  }
+}
